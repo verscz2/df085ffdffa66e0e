@@ -1,0 +1,8 @@
+Video URL:
+https://verscz2.github.io/player/?list=https://raw.githubusercontent.com/verscz2/df085ffdffa66e0e/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://verscz2.github.io/player/?list=https://raw.githubusercontent.com/verscz2/df085ffdffa66e0e/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Toonworld4all.me): https://user-images.lasyhost.tech/subtitles/676ddd6ca69ced588b91bd5306b3676a.ass
